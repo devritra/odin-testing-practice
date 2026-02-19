@@ -1,19 +1,26 @@
 {
-  "name": "odin-testing-practice",
-  "version": "1.0.0",
-  "description": "Practice for unit testing",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/devritra/odin-testing-practice.git"
-  },
-  "author": "Aritra Saha",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/devritra/odin-testing-practice/issues"
-  },
-  "homepage": "https://github.com/devritra/odin-testing-practice#readme"
+    "name": "odin-testing-practice",
+    "version": "1.0.0",
+    "description": "A practice project for unit testing",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/devritra/odin-testing-practice"
+    },
+    "keywords": [],
+    "author": "Aritra Saha",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/devritra/odin-testing-practice/issues"
+    },
+    "homepage": "https://github.com/devritra/odin-testing-practice#readme",
+    "devDependencies": {
+        "@eslint/js": "^9.39.1",
+        "eslint": "^9.39.1",
+        "globals": "^16.5.0",
+        "prettier": "3.6.2"
+    }
 }
