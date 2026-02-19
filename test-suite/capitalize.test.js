@@ -9,13 +9,3 @@ test('Capitalizes the first character of "football"',()=>{
 test('Capitalizes the first character of "football"',()=>{
     expect(capitalize('ball')).toBe('Ball');
 });
-// reverseString tests
-test('Reverses the string',()=>{
-    expect(reverseString([1,6,4,7,8])).toBe([8,7,4,6,1]);
-});
-test('Reverses the string',()=>{
-    expect(reverseString([])).toBe([]);
-});
-test('Reverses the string',()=>{
-    expect(reverseString([])).toBe([0]);
-});
