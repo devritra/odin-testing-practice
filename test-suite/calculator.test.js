@@ -1,5 +1,6 @@
 import { test } from '@jest/globals';
 import { expect } from '@jest/globals';
+import { calculator } from '../calculator';
 
 test('Adds two digits"',()=>{
     expect(calculator.add(5, 3)).toBe(8);
@@ -44,13 +45,13 @@ test('Multiplys two digits"',()=>{
 
 // divide
 test('Divides two digits"',()=>{
-    expect(calculator.div(5, 3)).toBeCloseTo(1.6);
+    expect(calculator.div(5, 3)).toBeCloseTo(1.666);
 });
 test('Divides two digits"',()=>{
-    expect(calculator.div(5, 0)).toBe(5);
+    expect(calculator.div(5, 0)).toBe(Infinity);
 });
 test('Divides two digits"',()=>{
-    expect(calculator.div(0, 0)).toBe(undefined);
+    expect(calculator.div(0, 0)).toBe(NaN);
 });
 test('Divides two digits"',()=>{
     expect(calculator.div(-5, 1)).toBe(-5);
